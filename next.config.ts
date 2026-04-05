@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Folosim webpack standard în loc de Turbopack
 };
 
 export default nextConfig;
